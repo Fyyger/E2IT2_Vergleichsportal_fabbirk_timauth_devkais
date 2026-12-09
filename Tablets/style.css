@@ -327,6 +327,33 @@ td a:hover{
     letter-spacing: 2px;
 }
 
+
+
+.pfeile{
+    position: fixed;
+    right: 25px;
+    width: 45px;
+    height: 45px;
+    text-decoration: none;
+    text-align: center;
+    background-color: #1E3A8A;
+    color: #FFFFFF;
+    border-radius: 50%; 
+    font-size: 1.3rem;
+    font-weight: 700;
+}
+
+.nach-oben{
+    bottom: 75px;
+    line-height: 40px;
+}
+
+.nach-unten{
+    bottom: 25px;
+    line-height: 43px;
+}
+
+
 /* Responsive */
 
 @media (min-width: 40em) and (max-width: 60em){
